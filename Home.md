@@ -3,10 +3,15 @@ The Javavengers
 Minutes
 
 Meeting date: 04/02/2024, 3:00 PM to 10:10 PM
+
 Location: SNO 122D
+
 Attending: Ahmed Hassan, Barno Tashpulatova, Bernard Bega, Mahri Yalkapova
+
 Absent: no one
+
 Facilitator: Ahmed Hassan
+
 Minutes Taker: Bernard Bega
 
 Discussion summary: We first discussed our team’s name and after throwing some ideas around we decided on Javavengers which is a play on the words Java and avengers. We then worked on getting our github repository up and running. We then discussed what our team meetings would take place at the same place and time. We then discussed our decisions for the following questions:
