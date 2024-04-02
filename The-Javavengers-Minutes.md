@@ -1,6 +1,5 @@
 
-The Javavengers
-Minutes
+The Javavengers Minutes
 
 Meeting date: 04/02/2024, 3:00 PM to 10:10 PM
 
