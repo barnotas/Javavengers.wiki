@@ -21,10 +21,15 @@ Discussion summary: We first discussed our team’s name and after throwing some
 The Javavengers Meeting 2
 
 Meeting date: 4/11/2024, 1:00 PM to 2:30 PM
+
 Location: SNO122C
+
 Attending: Mahri Yalkapova, Bernard Bega, Barno Tashpulatova, Ahmed Hassan
+
 Absent: no one
+
 Facilitator: Bernard Bega
+
 Minutes Taker: Mahri Yalkapova
 
 Discussion summary: We discussed the Iteration 0 assignment. First, we discussed the cover page containing information of the team, which includes our contact information and a link to the repository, as well as a picture with a blank GUI. Bernard worked on the cover page for our GitHub repository and submitted it. All of us were working on creating a simple GUI using Java for our Iteration 0 assignment. We figured out how to set up a simple window and push the changes we made to the repository. We used Java swing framework to create an application that presents a GUI screen, a close button and has embellishments like window resizing, minimize and restore, and close controls. We committed our code to the main branch. We also talked about the lecture on Tuesday and about how we will go about the paper prototyping for our application. 
