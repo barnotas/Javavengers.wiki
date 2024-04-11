@@ -17,3 +17,14 @@ Discussion summary: We first discussed our team’s name and after throwing some
 2. How will team members deal with another team member who does not appear to be shouldering their responsibilities within the project, or who is not contributing during team meetings? We will have team members re-iterate what their tasks are so that we can make sure that we are all on the same page as well as making sure everyone is paying attention and participating during meetings. We will also be checking in on each other to see how they are doing on their work and whether they are struggling with anything and need help.
 3. What will you do if circumstances prevents one or more team members from participating on the meeting day/time? We understand that life happens, however if someone is continuously missing meetings, we will check on them to see what the problem is and whether we need to move our meeting or not.
 4. Any other team-related issues that you believe will be helpful to establish at the outset. We decided that keeping deadlines can pose as a problem so in order to combat this, we decided that we would treat deadlines as if they were a day earlier so that we can have a day of wiggle room in case things do not run smoothly.
+
+The Javavengers Meeting 2
+
+Meeting date: 4/11/2024, 1:00 PM to 2:30 PM
+Location: SNO122C
+Attending: Mahri Yalkapova, Bernard Bega, Barno Tashpulatova, Ahmed Hassan
+Absent: no one
+Facilitator: Bernard Bega
+Minutes Taker: Mahri Yalkapova
+
+Discussion summary: We discussed the Iteration 0 assignment. First, we discussed the cover page containing information of the team, which includes our contact information and a link to the repository, as well as a picture with a blank GUI. Bernard worked on the cover page for our GitHub repository and submitted it. All of us were working on creating a simple GUI using Java for our Iteration 0 assignment. We figured out how to set up a simple window and push the changes we made to the repository. We used Java swing framework to create an application that presents a GUI screen, a close button and has embellishments like window resizing, minimize and restore, and close controls. We committed our code to the main branch. We also talked about the lecture on Tuesday and about how we will go about the paper prototyping for our application. 
