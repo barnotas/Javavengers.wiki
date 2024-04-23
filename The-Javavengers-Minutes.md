@@ -44,6 +44,8 @@ Attending: Mahri Yalkapova, Bernard Bega, Barno Tashpulatova, Ahmed Hassan
 
 Absent: no one 
 
-Facilitator: Mahri Yalkapova Minutes Taker: Ahmed Hassan 
+Facilitator: Mahri Yalkapova 
+
+Minutes Taker: Ahmed Hassan 
 
 Discussion summary: We discussed the main parts of the prototype. First we discussed what the main page would look like. We all started to brainstorm on which user stories to pick.  We drew out our ideas and took the best versions we needed. We started discussing on our project tab and how it would look. We all were giving out ideas to how this tab would function. We started talking about the three user stories that we are going to use. We started to draw what the UI is going to look like. We drew out the ideas on paper. 
