@@ -49,3 +49,20 @@ Facilitator: Mahri Yalkapova
 Minutes Taker: Ahmed Hassan 
 
 Discussion summary: We discussed the main parts of the prototype. First we discussed what the main page would look like. We all started to brainstorm on which user stories to pick.  We drew out our ideas and took the best versions we needed. We started discussing on our project tab and how it would look. We all were giving out ideas to how this tab would function. We started talking about the three user stories that we are going to use. We started to draw what the UI is going to look like. We drew out the ideas on paper. 
+
+The Javavengers Meeting 4
+
+Meeting date: 4/23/2024, 3:00 PM to 5:00 PM 
+
+Location: 222B
+
+Attending: Mahri Yalkapova, Bernard Bega, Barno Tashpulatova, Ahmed Hassan 
+
+Absent: no one 
+
+Facilitator:Bernard Bega
+
+Minutes Taker: Barno Tashpulatova 
+
+Discussion summary: We discussed the next steps of project and starting on coding part of project. We also discussed next assignments and took notes of main points and requirement. We started working on Iteration 1 assignment. 
+
