@@ -66,3 +66,21 @@ Minutes Taker: Barno Tashpulatova
 
 Discussion summary: We discussed the next steps of project and starting on coding part of project. We also discussed next assignments and took notes of main points and requirement. We started working on Iteration 1 assignment. 
 
+The Javavengers Meeting 5
+
+Meeting date: 4/30/2024, 3:00 PM to 5:00 PM 
+
+Location: 122D
+
+Attending: Mahri Yalkapova, Bernard Bega, Barno Tashpulatova, Ahmed Hassan 
+
+Absent: no one 
+
+Facilitator: Barno Tashpulatova
+
+Minutes Taker: Mahri Yalkapova
+
+Discussion summary: We talked about the Iteration 1 assignment and figured out the main classes we need. We organized these classes using the model/view/controller pattern. Right now, we have User and About as Object classes, App, Login, and About Screen as UI classes, and Driver as the Controller class. We also looked at two user stories:
+USX01: As a user, I want to set up the app so it includes my first name and email.
+USA02: As a user, I want to see an About screen for the app to check the version number.
+We made sequence diagrams for each of the user stories to show how these parts interact. We also talked about what each class and function will do and the fields they'll have. 
