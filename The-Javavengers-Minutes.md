@@ -83,4 +83,4 @@ Minutes Taker: Mahri Yalkapova
 Discussion summary: We talked about the Iteration 1 assignment and figured out the main classes we need. We organized these classes using the model/view/controller pattern. Right now, we have User and About as Object classes, App, Login, and About Screen as UI classes, and Driver as the Controller class. We also looked at two user stories:
 USX01: As a user, I want to set up the app so it includes my first name and email.
 USX02: As a user, I want to see an About screen for the app to check the version number.
-We made sequence diagrams for each of the user stories to show how these parts interact. We also talked about what each class and function will do and the fields they'll have. 
+We made sequence diagrams for each of the user stories to show how these parts interact. We also talked about what each class and function will do and the fields they'll have. We have divided the tasks between each other for our assignment that requires us to have a login and about screens.
