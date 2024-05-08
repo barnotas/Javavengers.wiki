@@ -84,3 +84,21 @@ Discussion summary: We talked about the Iteration 1 assignment and figured out t
 USX01: As a user, I want to set up the app so it includes my first name and email.
 USX02: As a user, I want to see an About screen for the app to check the version number.
 We made sequence diagrams for each of the user stories to show how these parts interact. We also talked about what each class and function will do and the fields they'll have. We have divided the tasks between each other for our assignment that requires us to have a login and about screens.
+
+The Javavengers Meeting 6
+
+Meeting date: 5/7/2024, 3:00 PM to 5:00 PM 
+
+Location: 122D
+
+Attending: Mahri Yalkapova, Bernard Bega, Barno Tashpulatova, Ahmed Hassan 
+
+Absent: no one 
+
+Facilitator: Mahri Yalkapova
+
+Minutes Taker: Ahmed Hassan
+
+Discussion summary: We talked more about Iteration 1 assignment and working out the details for the project. We organized how to do the Iteration and make the view for the about screen. Also created the diagram picture and also worked through the check in.  We split up the work Mahri has section A, D & Bernard has section B, E & Barno has section F & Ahmed has section C. The section A is complete and D is still being worked on. Section B, E is work in progress and as well as section C and F. Ahmed is still a little confused about some part of section C.
+
+
