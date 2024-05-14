@@ -102,3 +102,18 @@ Minutes Taker: Ahmed Hassan
 Discussion summary: We talked more about Iteration 1 assignment and working out the details for the project. We organized how to do the Iteration and make the view for the about screen. Also created the diagram picture and also worked through the check in.  We split up the work Mahri has section A, D & Bernard has section B, E & Barno has section F & Ahmed has section C. The section A is complete and D is still being worked on. Section B, E is work in progress and as well as section C and F. Ahmed is still a little confused about some part of section C.
 
 
+The Javavengers Meeting 7
+
+Meeting date: 5/14/2024, 3:00 PM to 5:00 PM 
+
+Location: 222C
+
+Attending: Mahri Yalkapova, Bernard Bega, Barno Tashpulatova, Ahmed Hassan 
+
+Absent: no one 
+
+Facilitator: Ahmed Hassan
+
+Minutes Taker: Mahri Yalkapova
+
+Discussion summary: We discussed the Login Screen implementation of our project. We talked about the user stories that are covered in Iteration 2. We looked at the code snippets provided for data export. We started changing the look of our applciation by adding tabs. We discussed who will do which part and when are we planning on finishing it. The first user story doesn't seem to bad and we already have some of teh code for the login, the tricky part would be figuring out the export/import in order to synchronize users and chnages that get implemented across devices. 
