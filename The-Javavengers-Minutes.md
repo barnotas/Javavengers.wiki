@@ -119,6 +119,24 @@ Minutes Taker: Mahri Yalkapova
 Discussion summary: We discussed the Login Screen implementation of our project. We talked about the user stories that are covered in Iteration 2. We looked at the code snippets provided for data export. We started changing the look of our application by adding tabs. We discussed who will do which part and when are we planning on finishing it. The first user story doesn't seem to bad and we already have some of the code for the login, the tricky part would be figuring out the export/import in order to synchronize users and changes that get implemented across devices. 
 Meeting date: 5/28/2024, 3:00 PM to 5:00 PM 
 
+The Javavengers Meeting 8
+
+Meeting date: 5/21/2024, 3:00 PM to 5:00 PM 
+
+Location: 222C
+
+Attending: Mahri Yalkapova, Bernard Bega, Barno Tashpulatova, Ahmed Hassan 
+
+Absent: no one 
+
+Facilitator: Barno Tashpulatova
+
+Minutes Taker: Mahri Yalkapova
+
+Discussion summary: In our recent discussions, we talked about several important parts of our project. We focused on making it easier to run the project by using a jar file. This will help us ensure the project works well in different setups. We also worked on creating unit tests to check our code for any mistakes. Additionally, we improved our user stories, especially for the login page and the feature to add new projects. In summary, we're working hard to make our project user-friendly and follow user stories.
+
+The Javavengers Meeting 9
+
 Location: 222C
 
 Attending: Mahri Yalkapova, Bernard Bega, Barno Tashpulatova, Ahmed Hassan 
