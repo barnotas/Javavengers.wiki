@@ -116,4 +116,18 @@ Facilitator: Ahmed Hassan
 
 Minutes Taker: Mahri Yalkapova
 
-Discussion summary: We discussed the Login Screen implementation of our project. We talked about the user stories that are covered in Iteration 2. We looked at the code snippets provided for data export. We started changing the look of our applciation by adding tabs. We discussed who will do which part and when are we planning on finishing it. The first user story doesn't seem to bad and we already have some of teh code for the login, the tricky part would be figuring out the export/import in order to synchronize users and chnages that get implemented across devices. 
+Discussion summary: We discussed the Login Screen implementation of our project. We talked about the user stories that are covered in Iteration 2. We looked at the code snippets provided for data export. We started changing the look of our application by adding tabs. We discussed who will do which part and when are we planning on finishing it. The first user story doesn't seem to bad and we already have some of the code for the login, the tricky part would be figuring out the export/import in order to synchronize users and changes that get implemented across devices. 
+Meeting date: 5/28/2024, 3:00 PM to 5:00 PM 
+
+Location: 222C
+
+Attending: Mahri Yalkapova, Bernard Bega, Barno Tashpulatova, Ahmed Hassan 
+
+Absent: no one 
+
+Facilitator: Ahmed Hassan
+
+Minutes Taker: Barno Tashpulatova
+
+Discussion summary: 
+The meeting has started with the discussion of demo presentation and building jar file. We stated working on the presentation for demo day assignment. We worked on running jar file in different systems since it was tested once. We came across another problem. The project seems to function properly, but adding new project feature generates two projects instead of one. We need to work on project model code in order to get a desired functionality. The meeting has ended with assigning tasks to group members. 
